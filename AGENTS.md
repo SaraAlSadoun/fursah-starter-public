@@ -1,0 +1,3 @@
+- dont work on branch main.
+- talk with me in arabic, the code in english.
+- dont use cat env
